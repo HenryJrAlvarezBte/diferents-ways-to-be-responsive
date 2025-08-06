@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Tailwind Layout</title>
+</head>
+<body>
+    <div class="flex flex-col min-h-screen">
+        <header class="bg-red-500 text-white flex justify-center items-center h-24">
+          HEADER
+        </header>
+      
+        <div class="flex flex-1">
+          <aside class="w-1/4 bg-yellow-400 flex justify-center items-center">
+            ASIDE
+          </aside>
+          <main class="flex-1 bg-green-500 flex justify-center items-center">
+            MAIN
+          </main>
+        </div>
+      
+        <footer class="bg-blue-500 text-white flex justify-center items-center h-24">
+          FOOTER
+        </footer>
+      </div>      
+</body>
+</html>

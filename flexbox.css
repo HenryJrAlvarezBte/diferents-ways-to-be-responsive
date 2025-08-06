@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  .flex-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+  
+  header, footer {
+    background: #ff595e;
+  }
+  
+  .content {
+    flex: 1;
+    display: flex;
+  }
+  
+  aside {
+    width: 200px;
+    background: #ffca3a;
+  }
+  
+  main {
+    flex: 1;
+    background: #8ac926;
+  }
+  
+  footer {
+    background: #1982c4;
+  }
+  
+  p {
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+  }
